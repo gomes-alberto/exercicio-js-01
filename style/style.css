@@ -1,0 +1,57 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: rgba(81, 12, 255, 255);
+}
+
+h1 {
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+section {
+    background-color: #ffffff;
+    width: 270px;
+    margin: auto;
+    padding: 45px 15px;
+    border-radius: 4px;
+    text-align: center;
+}
+
+section .imagem img{
+    width: 100px;
+}
+
+section .data {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+section label, span {
+    font-size: 30px;
+    font-weight: 750;
+    color: rgba(81, 12, 255, 255);
+}
+
+section span {
+    font-size: 15px;
+}
+
+p {
+    padding: 10px;
+    font: normal 10pt arial;
+    color: #ffffff;
+    font-weight: bold;
+    text-align: center;
+}
